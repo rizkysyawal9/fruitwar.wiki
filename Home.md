@@ -43,7 +43,7 @@ Jika kita ingin menghapus buah yang telah kita tanam, kita dapat ketuk shovel da
 
 Tujuan utama kita adalah untuk melindungi tree of life (yang berada di sebelah pojok kiri dari game fruit wars) dari Kecwa - kecwa jahat (yang bergerak secara horizontal, dari pojok kanan game fruit wars, menuju tree of life)
 
-![https://ibb.co/cJ2XPfK](https://ibb.co/cJ2XPfK) ![https://ibb.co/kK1p7qh](https://ibb.co/kK1p7qh)
+![https://ibb.co/cJ2XPfK](https://ibb.co/cJ2XPfK) ![https://i.ibb.co/Mn6bvPR/1-4.png](https://i.ibb.co/Mn6bvPR/1-4.png)
 
 Game tersebut berakhir saat kita berhasil membasmih seluruh Kecwa pada setiap scene atau ketika kita gagal karena kecwa telah makan 1 tree of life. 
 
